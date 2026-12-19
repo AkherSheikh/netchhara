@@ -1,0 +1,52 @@
+{
+  "name": "netchhara",
+  "version": "1.0.0",
+  "description": "Offline chat and file sharing for your local network. Run it on a phone (Termux), laptop or Raspberry Pi and chat over hotspot or Wi-Fi without internet.",
+  "main": "server.js",
+  "bin": {
+    "netchhara": "server.js"
+  },
+  "files": [
+    "server.js",
+    "public",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "offline-chat",
+    "local-network",
+    "lan-chat",
+    "hotspot",
+    "file-sharing",
+    "termux",
+    "socket.io",
+    "self-hosted",
+    "no-internet",
+    "qr-code"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "author": {
+    "name": "Akher Sheikh",
+    "url": "https://akher.dev"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkherSheikh/netchhara.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AkherSheikh/netchhara/issues"
+  },
+  "homepage": "https://github.com/AkherSheikh/netchhara#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.0",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  }
+}
