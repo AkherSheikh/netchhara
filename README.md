@@ -62,12 +62,22 @@ That idea became **Netchhara** (নেটছাড়া, "without net"). I buil
 
 ## Screenshots
 
-<!-- Add your screenshots to docs/ and uncomment:
-<p align="center">
-  <img src="docs/chat.png" width="280" alt="Netchhara chat screen">
-  <img src="docs/qr.png" width="280" alt="Netchhara QR code to join">
-</p>
--->
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/ss2.jpg" alt="Netchhara chat with messages and file sharing">
+      <br><sub><b>Chat and file sharing</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/ss3.jpg" alt="Netchhara QR code for joining over hotspot">
+      <br><sub><b>Join with a QR code</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/ss1.jpg" alt="Netchhara server running in Termux">
+      <br><sub><b>Running in Termux</b></sub>
+    </td>
+  </tr>
+</table>
 
 ## How it works
 
