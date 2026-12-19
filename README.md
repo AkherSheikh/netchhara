@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📡 Netchhara (নেটছাড়া)
+# Netchhara (নেটছাড়া)
 
 ### Offline chat and file sharing for your local network. No internet, no accounts, no cloud.
 
