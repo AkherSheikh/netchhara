@@ -1,0 +1,6 @@
+node_modules/
+netchhara-chats/
+chats/
+*.log
+.env
+.DS_Store
